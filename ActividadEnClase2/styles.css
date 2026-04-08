@@ -1,0 +1,209 @@
+/* ===== GENERAL ===== */
+body {
+    background: linear-gradient(135deg, #f5f7fa, #e9eef5);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2c3e50;
+}
+
+/* ===== TITULOS ===== */
+h2 {
+    font-weight: 600;
+    color: #1f2d3d;
+    margin-bottom: 20px;
+}
+
+/* ===== BOTONES ===== */
+.btn {
+    border-radius: 10px;
+    padding: 10px 18px;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+/* Botón principal */
+.btn-primary {
+    background: linear-gradient(135deg, #e69dfb, #b57ee5);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 4px 10px rgba(181,126,229,0.4);
+}
+
+/* Botón secundario */
+.btn-secondary {
+    background-color: #e69dfb;
+    color: #2c3e50;
+}
+
+.btn-secondary:hover {
+    background-color: #9370db;
+}
+
+/* ===== TABLA ===== */
+table {
+    width: 100%;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border-collapse: collapse;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Encabezado */
+table th {
+    background-color: #f4f6f9;
+    color: #34495e;
+    text-align: center;
+    font-weight: 600;
+    padding: 14px;
+}
+
+/* Celdas */
+table td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 12px;
+    border-top: 1px solid #ecf0f1;
+}
+
+/* ===== HOVER EN FILAS (MEJORADO) ===== */
+table tbody tr {
+    transition: all 0.2s ease;
+}
+
+table tbody tr:hover {
+    background-color: #eef4ff;
+    transform: scale(1.01);
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+    cursor: pointer;
+}
+
+/* ===== ACCIONES EN TABLA ===== */
+.acciones {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Botones tipo icono */
+.btn-icon {
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+/* ===== FORMULARIOS ===== */
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.05);
+}
+
+/* Inputs y selects */
+select, input {
+    border-radius: 10px !important;
+    border: 1px solid #dcdfe6;
+    padding: 10px;
+    transition: 0.2s;
+}
+
+select:focus, input:focus {
+    outline: none;
+    border-color: #b57ee5;
+    box-shadow: 0px 0px 5px rgba(181,126,229,0.3);
+}
+
+/* ===== BUSCADOR MEJORADO ===== */
+.search-box {
+    width: 100%;
+    max-width: 320px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 40px 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #dcdfe6;
+    transition: 0.3s;
+}
+
+.search-box input:focus {
+    border-color: #b57ee5;
+    box-shadow: 0px 0px 6px rgba(181,126,229,0.4);
+}
+
+.search-box i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #7f8c8d;
+}
+
+/* ===== MENSAJES ===== */
+.alert {
+    border-radius: 10px;
+    font-weight: 500;
+    padding: 12px;
+}
+
+/* Éxito */
+.alert-success {
+    background-color: #eafaf1;
+    color: #27ae60;
+}
+
+/* Error */
+.alert-danger {
+    background-color: #fdecea;
+    color: #e74c3c;
+}
+
+/* ===== BADGES DE ESTADO (MEJORADOS) ===== */
+.badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* Activo */
+.badge-activo {
+    background-color: #eafaf1;
+    color: #27ae60;
+}
+
+/* Vacaciones */
+.badge-vacaciones {
+    background-color: #53EAFD;
+    color: #f39c12;
+}
+
+/* Baja */
+.badge-baja {
+    background-color: #fdecea;
+    color: #e74c3c;
+}
+
+/* ===== CONTENEDOR ===== */
+.container {
+    max-width: 1000px;
+}
+
+/* ===== TARJETA ===== */
+.card-custom {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0px 3px 12px rgba(0,0,0,0.05);
+}
